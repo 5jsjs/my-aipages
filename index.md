@@ -5,15 +5,27 @@ title: 首页
 
 # 我的AI笔记
 
-这里存放和 AI 对话整理后的教程与经验。
+这里存放与 AI 对话整理后的教程、经验和思考。
 
 ## 最新文章
 
-<ul>
-  {% for post in site.posts %}
-    <li>
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-      <small>{{ post.date | date: "%Y-%m-%d" }}</small>
-    </li>
-  {% endfor %}
-</ul>
+{% for post in site.posts %}
+<article class="post-card">
+  <div class="post-meta">
+    <time>{{ post.date | date: "%Y年%m月%d日" }}</time>
+    {% if post.tags %}
+      <span class="tags">
+        {% for tag in post.tags %}
+          <span class="tag">{{ tag }}</span>
+        {% endfor %}
+      </span>
+    {% endif %}
+  </div>
+  <h2 class="post-title">
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+  </h2>
+  {% if post.excerpt %}
+    <p class="post-excerpt">{{ post.excerpt | strip_html | truncate: 120 }}</p>
+  {% endif %}
+</article>
+{% endfor %}
