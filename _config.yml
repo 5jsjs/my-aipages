@@ -3,5 +3,9 @@ description: 存放与AI对话整理后的教程和笔记
 markdown: kramdown
 permalink: /:title/
 
+# 分页设置
+paginate: 10
+paginate_path: "/page:num/"
+
 # 可选：时区
 timezone: Asia/Taipei
