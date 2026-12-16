@@ -5,12 +5,105 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{% if page.title %}{{ page.title }} - {% endif %}{{ site.title }}</title>
   <style>
-    body { max-width: 800px; margin: 40px auto; padding: 0 20px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; }
-    a { color: #0366d6; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    ul { padding-left: 20px; }
-    small { color: #666; margin-left: 8px; }
-  </style>
+  :root {
+    --text: #1a1a1a;
+    --muted: #666;
+    --border: #eaeaea;
+    --link: #111;
+    --bg: #fff;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.7;
+    color: var(--text);
+    background: var(--bg);
+    font-size: 17px;
+  }
+
+  header {
+    margin-bottom: 48px;
+  }
+
+  header h1 {
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin: 0 0 8px;
+  }
+
+  header p {
+    color: var(--muted);
+    margin: 0;
+    font-size: 1rem;
+  }
+
+  h1, h2, h3 {
+    line-height: 1.3;
+    font-weight: 600;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  /* 文章卡片 */
+  .post-card {
+    padding: 28px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .post-card:last-child {
+    border-bottom: none;
+  }
+
+  .post-meta {
+    font-size: 0.875rem;
+    color: var(--muted);
+    margin-bottom: 8px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .tag {
+    background: #f4f4f4;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+  }
+
+  .post-title {
+    font-size: 1.25rem;
+    margin: 0 0 8px;
+  }
+
+  .post-excerpt {
+    color: var(--muted);
+    margin: 0;
+    font-size: 0.95rem;
+  }
+
+  /* 文章内页 */
+  article {
+    margin-top: 20px;
+  }
+
+  article h1 {
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+  }
+</style>
 </head>
 <body>
   <header>
