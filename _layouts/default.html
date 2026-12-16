@@ -8,9 +8,8 @@
   :root {
     --text: #1a1a1a;
     --muted: #666;
-    --link: #1a0dab;
-    --url: #006621;
-    --border: #ebebeb;
+    --border: #eaeaea;
+    --link: #111;
     --bg: #fff;
   }
 
@@ -19,28 +18,28 @@
   body {
     max-width: 720px;
     margin: 0 auto;
-    padding: 32px 20px 80px;
+    padding: 40px 20px 80px;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    line-height: 1.6;
+    line-height: 1.7;
     color: var(--text);
     background: var(--bg);
-    font-size: 16px;
+    font-size: 17px;
   }
 
   header {
-    margin-bottom: 36px;
+    margin-bottom: 48px;
   }
 
   header h1 {
-    font-size: 1.6rem;
+    font-size: 1.75rem;
     font-weight: 600;
-    margin: 0 0 6px;
+    margin: 0 0 8px;
   }
 
   header p {
     color: var(--muted);
     margin: 0;
-    font-size: 0.95rem;
+    font-size: 1rem;
   }
 
   h1, h2, h3 {
@@ -57,78 +56,50 @@
     text-decoration: underline;
   }
 
-  .search-results {
-    margin-top: 24px;
+  .post-card {
+    padding: 28px 0;
+    border-bottom: 1px solid var(--border);
   }
 
-  .result-item {
-    margin-bottom: 28px;
-    padding-bottom: 8px;
+  .post-card:last-child {
+    border-bottom: none;
   }
 
-  .result-title {
-    font-size: 1.2rem;
-    font-weight: 400;
-    margin: 0 0 4px;
-    line-height: 1.35;
-  }
-
-  .result-title a {
-    color: var(--link);
-  }
-
-  .result-url {
-    font-size: 0.85rem;
-    color: var(--url);
-    margin-bottom: 4px;
-    word-break: break-all;
-  }
-
-  .result-snippet {
-    font-size: 0.95rem;
-    color: #4d5156;
-    margin: 0 0 6px;
-    line-height: 1.5;
-  }
-
-  .result-meta {
-    font-size: 0.82rem;
+  .post-meta {
+    font-size: 0.875rem;
     color: var(--muted);
-  }
-
-  .pagination {
-    margin-top: 48px;
-    padding-top: 24px;
-    border-top: 1px solid var(--border);
+    margin-bottom: 8px;
     display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
+    gap: 12px;
     align-items: center;
+    flex-wrap: wrap;
   }
 
-  .page-link, .page-current {
-    display: inline-block;
-    padding: 6px 12px;
+  .tag {
+    background: #f4f4f4;
+    padding: 2px 8px;
     border-radius: 4px;
-    font-size: 0.9rem;
+    font-size: 0.8rem;
   }
 
-  .page-current {
-    background: #f1f3f4;
-    font-weight: 600;
+  .post-title {
+    font-size: 1.25rem;
+    margin: 0 0 8px;
   }
 
-  .page-link:hover {
-    background: #f8f9fa;
+  .post-excerpt {
+    color: var(--muted);
+    margin: 0;
+    font-size: 0.95rem;
   }
 
   article {
-    margin-top: 12px;
+    margin-top: 20px;
   }
 
   article h1 {
-    font-size: 1.7rem;
-    margin-bottom: 16px;
+    font-size: 1.8rem;
+    margin-bottom: 12px;
   }
 </style>
 </head>
