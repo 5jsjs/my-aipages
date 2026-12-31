@@ -3,5 +3,12 @@ description: 存放与AI对话整理后的教程和笔记
 markdown: kramdown
 permalink: /:title/
 
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
 # 可选：时区
 timezone: Asia/Taipei
